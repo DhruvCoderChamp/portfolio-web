@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>Dhruv Vinay Jha | Full Stack Backend Developer</title>
+    <meta name="description" content="Portfolio of Dhruv Vinay Jha, a Full Stack Backend Developer with 2.5+ years of experience specializing in Java, Spring Boot, Microservices, Kafka, AWS, and Rust.">
+    <meta name="keywords" content="Dhruv Vinay Jha, Backend Developer, Full Stack Developer, Java, Spring Boot, Microservices, Kafka, AWS, Rust, Bangalore">
+    <meta name="author" content="Dhruv Vinay Jha">
+    
+    <!-- OpenGraph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Dhruv Vinay Jha | Full Stack Backend Developer">
+    <meta property="og:description" content="Portfolio of Dhruv Vinay Jha, a Full Stack Backend Developer with 2.5+ years of experience specializing in Java, Spring Boot, Microservices, Kafka, AWS, and Rust.">
+    <meta property="og:url" content="https://jhadhruv09.github.io">
+    <meta property="og:site_name" content="Dhruv Vinay Jha Portfolio">
+    
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Dhruv Vinay Jha | Full Stack Backend Developer">
+    <meta name="twitter:description" content="Portfolio of Dhruv Vinay Jha, a Full Stack Backend Developer with 2.5+ years of experience specializing in Java, Spring Boot, Microservices, Kafka, AWS, and Rust.">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header id="header">
+        <div class="container nav-wrapper">
+            <a href="#hero" class="logo">
+                &lt;<span>Dhruv</span>/&gt;
+            </a>
+            
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#achievements">Achievements</a></li>
+                    <li><a href="#resume">Resume</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <button class="hamburger" id="menu-btn" aria-label="Toggle navigation menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Nav Overlay -->
+    <ul class="mobile-nav" id="mobile-menu">
+        <li><a href="#about" class="mobile-link">About</a></li>
+        <li><a href="#experience" class="mobile-link">Experience</a></li>
+        <li><a href="#projects" class="mobile-link">Projects</a></li>
+        <li><a href="#skills" class="mobile-link">Skills</a></li>
+        <li><a href="#achievements" class="mobile-link">Achievements</a></li>
+        <li><a href="#resume" class="mobile-link">Resume</a></li>
+        <li><a href="#contact" class="mobile-link">Contact</a></li>
+    </ul>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="hero-bg"></div>
+        <div class="hero-grid-pattern"></div>
+        
+        <div class="container hero-content">
+            <span class="hero-intro">Hi, my name is</span>
+            <h1 class="hero-name">Dhruv Vinay Jha</h1>
+            <h2 class="hero-tagline">Full Stack Backend Developer · Spring Boot · Cloud Solutions</h2>
+            
+            <p class="hero-summary">
+                I am a Full Stack Backend Developer with 2.5+ years of professional experience building secure, scalable microservices and high-throughput systems. Specializing in Java, Spring Boot, Kafka, and cloud infrastructure, with proven impact including a 75% response latency reduction in enterprise solutions.
+            </p>
+            
+            <div class="hero-meta">
+                <div class="hero-meta-item">
+                    <!-- Pin Icon -->
+                    <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 2a8 8 0 00-8 8c0 5.25 8 12 8 12s8-6.75 8-12a8 8 0 00-8-8z"/><circle cx="12" cy="10" r="3"/></svg>
+                    <span>Bangalore, India</span>
+                </div>
+                <div class="hero-meta-item">
+                    <!-- Briefcase Icon -->
+                    <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v16"/></svg>
+                    <span>2.5+ Years Experience</span>
+                </div>
+            </div>
+            
+            <div class="hero-actions">
+                <a href="resume.pdf" target="_blank" class="btn btn-primary">
+                    <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/><path d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/></svg>
+                    View Resume
+                </a>
+                <a href="resume.pdf" download="Dhruv_Vinay_Jha_Resume.pdf" class="btn btn-outline">
+                    <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1M12 4v12m0 0l-4-4m4 4l4-4"/></svg>
+                    Download Resume
+                </a>
+                <a href="https://github.com/DhruvCoderChamp" target="_blank" class="btn btn-outline" aria-label="GitHub Profile">
+                    <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+                    GitHub
+                </a>
+                <a href="https://www.linkedin.com/in/dhruv-jha09/" target="_blank" class="btn btn-outline" aria-label="LinkedIn Profile">
+                    <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                    LinkedIn
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about">
+        <div class="container">
+            <span class="section-mono">// 01. Briefing</span>
+            <h2 class="section-title">About Me</h2>
+            
+            <div class="about-grid reveal">
+                <div class="about-text">
+                    <p>
+                        I am a professional Full Stack Backend Developer with 2.5 years of experience building secure, high-performance backends and scalable microservices architectures. I have spent my career designing and implementing robust systems that resolve real-world bottlenecks, ensuring smooth customer journeys and technical integrity.
+                    </p>
+                    <p>
+                        My core focus lies in the **Java and Spring Boot ecosystem**, where I specialize in event-driven messaging, performance tuning, secure registration/authentication protocols, and third-party integrations. Additionally, I enjoy exploring the boundary of **local-first architectures and AI-powered workspaces** using Rust and Tauri 2.
+                    </p>
+                    <p>
+                        I thrives when solving complex engineering problems such as **multithreaded computations, database query optimizations, API designs**, and establishing clean, automated CI/CD cycles. I am actively seeking full-time backend and full-stack software engineering roles.
+                    </p>
+                </div>
+                
+                <div class="about-highlight-box">
+                    <h3 style="font-size: 1.1rem; font-family: var(--font-mono); color: var(--text-primary); margin-bottom: 1.5rem;">Key Metrics</h3>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <span class="stat-num">75%</span>
+                            <span class="stat-label">Latency Reduced</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-num">300+</span>
+                            <span class="stat-label">DSA Solved</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-num">2.5+</span>
+                            <span class="stat-label">Years of Exp</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-num">100+</span>
+                            <span class="stat-label">Active Users (MyMorning)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience">
+        <div class="container">
+            <span class="section-mono">// 02. Professional History</span>
+            <h2 class="section-title">Work Experience</h2>
+            
+            <div class="experience-timeline">
+                
+                <!-- TCS -->
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-header">
+                        <h3 class="timeline-title">Backend Developer · <span>Tata Consultancy Services</span></h3>
+                        <div class="timeline-meta">
+                            <span>NEST UK Pension Scheme</span>
+                            <span>June 2024 – Present</span>
+                            <span>Bangalore, India</span>
+                        </div>
+                    </div>
+                    <div class="timeline-body">
+                        <ul class="timeline-bullets">
+                            <li><b>Registration & Login:</b> Architected and developed Spring Boot microservices for member registration, login, eligibility validation, and OTP verification, powering Enrolled Member and Self-Employed journeys on the NEST UK Pension platform.</li>
+                            <li><b>Performance Tuning:</b> Optimized API performance using Java 8 CompletableFuture, multithreading, and thread pools, <b>reducing response latency by 75%</b>.</li>
+                            <li><b>API Integration:</b> Designed and integrated RESTful APIs with Angular for secure member onboarding, connecting to external services to validate identity, enrollment status, and eligibility.</li>
+                            <li><b>OTP Security:</b> Built secure OTP verification workflows with email/SMS notifications, retry limits, expiry validation, and fallback mechanisms.</li>
+                            <li><b>Deployment & Ops:</b> Containerized microservices with Docker, contributed to CI/CD pipelines, and used Elasticsearch (ELK Stack) with correlation UUIDs to trace and resolve production issues.</li>
+                        </ul>
+                        <div class="timeline-techs">
+                            <span class="tech-badge">Java</span>
+                            <span class="tech-badge">Spring Boot</span>
+                            <span class="tech-badge">Microservices</span>
+                            <span class="tech-badge">Docker</span>
+                            <span class="tech-badge">Elasticsearch</span>
+                            <span class="tech-badge">RESTful APIs</span>
+                            <span class="tech-badge">CompletableFuture</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Easyops -->
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-header">
+                        <h3 class="timeline-title">Software Engineer Intern · <span>Easyops Technologies</span></h3>
+                        <div class="timeline-meta">
+                            <span>Backend & Integrations</span>
+                            <span>Sept 2023 – Feb 2024</span>
+                            <span>Bangalore, India</span>
+                        </div>
+                    </div>
+                    <div class="timeline-body">
+                        <ul class="timeline-bullets">
+                            <li>Developed Spring Boot microservices with Eureka Service Discovery and API Gateway for dynamic service registration and routing.</li>
+                            <li>Implemented Order–Inventory integration using OpenFeign, <b>reducing processing latency by 40%</b>.</li>
+                            <li>Collaborated in an Agile environment, contributing to sprint planning, stand-ups, and timely feature delivery.</li>
+                        </ul>
+                        <div class="timeline-techs">
+                            <span class="tech-badge">Java</span>
+                            <span class="tech-badge">Spring Boot</span>
+                            <span class="tech-badge">Eureka</span>
+                            <span class="tech-badge">API Gateway</span>
+                            <span class="tech-badge">OpenFeign</span>
+                            <span class="tech-badge">Agile</span>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <div class="container">
+            <span class="section-mono">// 03. Selected Artifacts</span>
+            <h2 class="section-title">Projects</h2>
+            
+            <div class="project-grid">
+                
+                <!-- Featured Project: Tessera -->
+                <div class="project-card featured reveal">
+                    <div class="project-header">
+                        <div class="project-icon">
+                            <!-- Terminal / Code icon -->
+                            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M8 9l3 3-3 3m5 0h3M5 20h14a2 2 0 002-2V6a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/aiarchitectslabs/tessera" target="_blank" class="project-link-icon" aria-label="Tessera GitHub Repository">
+                                <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+                            </a>
+                            <a href="https://aiarchitectslabs.github.io/tessera" target="_blank" class="project-link-icon" aria-label="Tessera Live site">
+                                <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <h3 class="project-title">Tessera</h3>
+                    <p style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--accent); margin-bottom: 0.75rem;">Featured Project · Desktop AI Agent Workspace</p>
+                    <p class="project-desc">
+                        A local-first desktop workspace built to host AI agents and tool sets. Solves latency and privacy bottlenecks associated with cloud AI workflows by routing agent scripts and playbooks locally on the user's computer.
+                    </p>
+                    
+                    <div class="project-contrib">
+                        <b>My Contribution:</b> Engineered the secure Bun-based sidecar runtime for local script execution, established cross-process communication via WebSocket/HTTP, created typed Monorepo workspaces, and implemented origin/token validation for secure frontend-to-runtime transport.
+                    </div>
+                    
+                    <div class="project-tags">
+                        <span class="tech-badge">Tauri 2</span>
+                        <span class="tech-badge">Rust</span>
+                        <span class="tech-badge">Bun Workspaces</span>
+                        <span class="tech-badge">React</span>
+                        <span class="tech-badge">TypeScript</span>
+                        <span class="tech-badge">WebSockets</span>
+                    </div>
+                    
+                    <div class="project-actions">
+                        <a href="https://aiarchitectslabs.github.io/tessera" target="_blank" class="btn btn-primary btn-sm">Live Demo →</a>
+                        <a href="https://github.com/aiarchitectslabs/tessera" target="_blank" class="btn btn-outline btn-sm">GitHub →</a>
+                    </div>
+                </div>
+                
+                <!-- Project 2: MyMorning -->
+                <div class="project-card reveal">
+                    <div class="project-header">
+                        <div class="project-icon">
+                            <!-- Shopping cart icon -->
+                            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"/></svg>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://mymorning.in" target="_blank" class="project-link-icon" aria-label="MyMorning Live site">
+                                <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <h3 class="project-title">MyMorning</h3>
+                    <p style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--accent); margin-bottom: 0.75rem;">Full Stack Food Ordering Platform</p>
+                    <p class="project-desc">
+                        A subscription-based meal and food ordering web application designed to automate client subscriptions, order delivery tracking, and backend inventory management. Serves over 100+ active users.
+                    </p>
+                    
+                    <div class="project-contrib">
+                        <b>My Contribution:</b> Developed the end-to-end full stack structure. Designed the admin panel showing real-time metrics and order statuses, implemented the customer subscription model with dynamic menu permissions, and collaborated on gathering core client workflow specifications.
+                    </div>
+                    
+                    <div class="project-tags">
+                        <span class="tech-badge">Java</span>
+                        <span class="tech-badge">Spring Boot</span>
+                        <span class="tech-badge">React</span>
+                        <span class="tech-badge">MySQL</span>
+                        <span class="tech-badge">RESTful APIs</span>
+                    </div>
+                    
+                    <div class="project-actions">
+                        <a href="https://mymorning.in" target="_blank" class="btn btn-primary btn-sm">Live Demo →</a>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- Technical Skills Section -->
+    <section id="skills">
+        <div class="container">
+            <span class="section-mono">// 04. Core Stack</span>
+            <h2 class="section-title">Technical Skills</h2>
+            
+            <div class="skills-grid reveal">
+                <!-- Languages -->
+                <div class="skill-category">
+                    <h3 class="skill-category-title">
+                        <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/></svg>
+                        Languages
+                    </h3>
+                    <div class="skill-badges">
+                        <span class="skill-badge">Java</span>
+                        <span class="skill-badge">JavaScript</span>
+                        <span class="skill-badge">TypeScript</span>
+                        <span class="skill-badge">Rust</span>
+                        <span class="skill-badge">SQL</span>
+                    </div>
+                </div>
+                
+                <!-- Backend -->
+                <div class="skill-category">
+                    <h3 class="skill-category-title">
+                        <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M5 12a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v4a2 2 0 01-2 2M5 12a2 2 0 00-2 2v4a2 2 0 002 2h14a2 2 0 002-2v-4a2 2 0 00-2-2"/></svg>
+                        Backend Frameworks
+                    </h3>
+                    <div class="skill-badges">
+                        <span class="skill-badge">Spring Boot</span>
+                        <span class="skill-badge">Spring Security</span>
+                        <span class="skill-badge">Spring Cloud</span>
+                        <span class="skill-badge">Hibernate</span>
+                        <span class="skill-badge">RESTful APIs</span>
+                        <span class="skill-badge">API Design</span>
+                    </div>
+                </div>
+                
+                <!-- Databases & Messaging -->
+                <div class="skill-category">
+                    <h3 class="skill-category-title">
+                        <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 7v10c0 2.21 3.58 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.58 4 8 4s8-1.79 8-4M4 7c0-2.21 3.58-4 8-4s8 1.79 8 4m0 5c0 2.21-3.58 4-8 4s-8-1.79-8-4"/></svg>
+                        Data & Messaging
+                    </h3>
+                    <div class="skill-badges">
+                        <span class="skill-badge">MySQL</span>
+                        <span class="skill-badge">PostgreSQL</span>
+                        <span class="skill-badge">MongoDB</span>
+                        <span class="skill-badge">Apache Kafka</span>
+                    </div>
+                </div>
+                
+                <!-- Cloud & DevOps -->
+                <div class="skill-category">
+                    <h3 class="skill-category-title">
+                        <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M19 11a7 7 0 01-7 7m0 0a7 7 0 01-7-7m7 7v4m0 0H8m4 0h4m-4-8a3 3 0 100-6 3 3 0 000 6z"/></svg>
+                        Cloud & Infrastructure
+                    </h3>
+                    <div class="skill-badges">
+                        <span class="skill-badge">AWS</span>
+                        <span class="skill-badge">Docker</span>
+                        <span class="skill-badge">Kubernetes</span>
+                        <span class="skill-badge">Git</span>
+                        <span class="skill-badge">CI/CD</span>
+                        <span class="skill-badge">Elasticsearch (ELK)</span>
+                    </div>
+                </div>
+                
+                <!-- Frontend & Desktop -->
+                <div class="skill-category">
+                    <h3 class="skill-category-title">
+                        <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                        Frontend & Desktop
+                    </h3>
+                    <div class="skill-badges">
+                        <span class="skill-badge">React</span>
+                        <span class="skill-badge">Angular</span>
+                        <span class="skill-badge">Tauri 2</span>
+                        <span class="skill-badge">Vite</span>
+                    </div>
+                </div>
+                
+                <!-- AI & Architecture -->
+                <div class="skill-category">
+                    <h3 class="skill-category-title">
+                        <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.2a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/></svg>
+                        AI & Architecture
+                    </h3>
+                    <div class="skill-badges">
+                        <span class="skill-badge">LangChain4j</span>
+                        <span class="skill-badge">OpenAI & RAG</span>
+                        <span class="skill-badge">MCP (Model Context Protocol)</span>
+                        <span class="skill-badge">Microservices</span>
+                        <span class="skill-badge">Event-Driven Arch</span>
+                        <span class="skill-badge">Distributed Systems</span>
+                        <span class="skill-badge">Multithreading</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section id="achievements">
+        <div class="container">
+            <span class="section-mono">// 05. Milestones</span>
+            <h2 class="section-title">Achievements</h2>
+            
+            <div class="achievements-grid reveal">
+                <!-- Achievement 1: TCS Award -->
+                <div class="achievement-card">
+                    <div class="achievement-icon">
+                        <svg width="32" height="32" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 8v13m0-13V6a2 2 0 112 2h-2zm0 0V6a2 2 0 10-2 2h2zm0 0H9m3 0h3M5 8a2 2 0 012-2h10a2 2 0 012 2v3a7 7 0 01-14 0V8z"/></svg>
+                    </div>
+                    <div class="achievement-value">TCS</div>
+                    <h3 class="achievement-title">On-the-Spot Award</h3>
+                    <p class="achievement-desc">Awarded for delivering high-quality microservice features across multiple production releases.</p>
+                </div>
+                
+                <!-- Achievement 2: LeetCode -->
+                <div class="achievement-card">
+                    <div class="achievement-icon">
+                        <svg width="32" height="32" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9.663 17h4.673M12 3v1m6.364.364l-.707.707M21 12h-1M4 12H3m3.343-5.657l.707-.707m2.808 13.019l-.707.707M12 21v-1m4.243-1.657l.707.707M12 7a5 5 0 100 10 5 5 0 000-10z"/></svg>
+                    </div>
+                    <div class="achievement-value">300+</div>
+                    <h3 class="achievement-title">DSA Problems</h3>
+                    <p class="achievement-desc">Solved 300+ data structures and algorithms questions on LeetCode and GeeksforGeeks.</p>
+                </div>
+                
+                <!-- Achievement 3: CodeVita -->
+                <div class="achievement-card">
+                    <div class="achievement-icon">
+                        <svg width="32" height="32" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/></svg>
+                    </div>
+                    <div class="achievement-value">#2473</div>
+                    <h3 class="achievement-title">TCS CodeVita</h3>
+                    <p class="achievement-desc">Secured national Rank 2473 out of 68,000+ competitors in global programming competition.</p>
+                </div>
+                
+                <!-- Achievement 4: AWS -->
+                <div class="achievement-card">
+                    <div class="achievement-icon">
+                        <svg width="32" height="32" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z"/></svg>
+                    </div>
+                    <div class="achievement-value">AWS</div>
+                    <h3 class="achievement-title">Cloud Practitioner</h3>
+                    <p class="achievement-desc">Certified cloud professional demonstrating foundations in AWS infrastructure and security.</p>
+                </div>
+            </div>
+            
+            <!-- Education Box below achievements -->
+            <div style="margin-top: 4.5rem;">
+                <span class="section-mono" style="text-align: center; display: block; margin-bottom: 1.5rem;">// Educational Background</span>
+                <div class="education-card reveal">
+                    <div class="education-details">
+                        <h3>University of Mumbai</h3>
+                        <p class="education-degree">B.E., Computer Science and Engineering</p>
+                        <span class="education-cgpa">CGPA: 8.48</span>
+                    </div>
+                    <div class="education-meta">
+                        <span class="education-year">July 2019 – June 2023</span>
+                        <div class="education-loc">Mumbai, India</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resume Download Section -->
+    <section id="resume" class="resume-section">
+        <div class="container reveal">
+            <span class="section-mono">// 06. Access Document</span>
+            <h2 class="section-title">Resume & CV</h2>
+            
+            <div class="resume-box">
+                <p>
+                    For detailed career summaries, employment logs, and academic credentials, you can open my resume directly in a new tab or download an ATS-friendly PDF copy of it.
+                </p>
+                <div class="resume-buttons">
+                    <a href="resume.pdf" target="_blank" class="btn btn-primary">
+                        <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/><path d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/></svg>
+                        View Resume PDF
+                    </a>
+                    <a href="resume.pdf" download="Dhruv_Vinay_Jha_Resume.pdf" class="btn btn-outline">
+                        <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1M12 4v12m0 0l-4-4m4 4l4-4"/></svg>
+                        Download Resume
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container reveal">
+            <span class="section-mono">// 07. Interaction</span>
+            <div class="contact-box">
+                <h2 class="contact-title">Let's build something great together.</h2>
+                <p class="contact-lead">
+                    I am currently open to new backend, full-stack, and software engineering opportunities. Whether you have a question, want to discuss a project, or just want to connect, feel free to reach out!
+                </p>
+                
+                <div class="contact-meta">
+                    <div class="contact-item">
+                        <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                        <a href="mailto:jhadhruv09@gmail.com">jhadhruv09@gmail.com</a>
+                    </div>
+                    <div class="contact-item">
+                        <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 2a8 8 0 00-8 8c0 5.25 8 12 8 12s8-6.75 8-12a8 8 0 00-8-8z"/><circle cx="12" cy="10" r="3"/></svg>
+                        <span>Bangalore, Karnataka, India</span>
+                    </div>
+                </div>
+                
+                <a href="mailto:jhadhruv09@gmail.com" class="btn btn-primary">
+                    <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                    Email Me
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-wrapper">
+            <div class="footer-copy">
+                &copy; 2026 Dhruv Vinay Jha. Designed and built with care.
+            </div>
+            
+            <div class="footer-socials">
+                <a href="https://www.linkedin.com/in/dhruv-jha09/" target="_blank" class="social-link" aria-label="LinkedIn">
+                    <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.779-1.75-1.75s.784-1.75 1.75-1.75 1.75.779 1.75 1.75-.784 1.75-1.75 1.75zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                </a>
+                <a href="https://github.com/DhruvCoderChamp" target="_blank" class="social-link" aria-label="GitHub">
+                    <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                </a>
+                <a href="https://leetcode.com/u/dhruvj7/" target="_blank" class="social-link" aria-label="LeetCode">
+                    <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M16.102 17.93l-2.69 2.607c-.466.451-1.111.696-1.744.696a2.285 2.285 0 01-1.744-.696L5.8 16.634a2.453 2.453 0 010-3.414l5.908-5.727c.465-.45 1.111-.696 1.744-.696.632 0 1.278.246 1.744.696l2.906 2.817a.644.644 0 010 1.01.626.626 0 01-.89 0L14.4 8.504c-.218-.211-.532-.326-.84-.326-.308 0-.623.115-.84.326L6.812 14.23a1.205 1.205 0 000 1.677l4.124 3.993a1.12 1.12 0 001.68 0l2.69-2.607a.626.626 0 01.89 0c.245.237.245.623 0 .86m4.845-6.241a.625.625 0 00-.89-.002l-5.632 5.461a.64.64 0 00-.18.455.617.617 0 00.18.452c.247.24.646.24.893 0l5.631-5.46a.617.617 0 000-.906"/></svg>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript Interactions -->
+    <script src="script.js"></script>
+</body>
+</html>
